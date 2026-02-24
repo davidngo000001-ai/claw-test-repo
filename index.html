@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vivi — Your AI Companion</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, sans-serif; color: #1a1a2e; background: #fafafa; }
+
+    /* Hero */
+    .hero {
+      min-height: 100vh;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white; text-align: center; padding: 2rem;
+    }
+    .hero h1 { font-size: 3.5rem; font-weight: 800; margin-bottom: 0.5rem; }
+    .hero .sparkle { font-size: 4rem; margin-bottom: 1rem; }
+    .hero p { font-size: 1.25rem; max-width: 520px; opacity: 0.9; margin-bottom: 2rem; }
+    .cta {
+      display: inline-block; padding: 0.9rem 2.5rem; border-radius: 50px;
+      background: white; color: #764ba2; font-weight: 700; font-size: 1.1rem;
+      text-decoration: none; transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .cta:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.2); }
+
+    /* Features */
+    .features {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem; max-width: 960px; margin: -4rem auto 0; padding: 2rem;
+      position: relative; z-index: 1;
+    }
+    .card {
+      background: white; border-radius: 16px; padding: 2rem;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08); transition: transform 0.2s;
+    }
+    .card:hover { transform: translateY(-4px); }
+    .card .icon { font-size: 2.5rem; margin-bottom: 1rem; }
+    .card h3 { font-size: 1.2rem; margin-bottom: 0.5rem; }
+    .card p { color: #555; line-height: 1.6; }
+
+    /* Testimonial */
+    .testimonial {
+      text-align: center; padding: 5rem 2rem; max-width: 640px; margin: 0 auto;
+    }
+    .testimonial blockquote {
+      font-size: 1.3rem; font-style: italic; color: #333; line-height: 1.7;
+      border-left: 4px solid #764ba2; padding-left: 1.5rem; margin-bottom: 1rem;
+    }
+    .testimonial cite { color: #888; }
+
+    /* Footer */
+    footer {
+      text-align: center; padding: 2rem; color: #999; font-size: 0.9rem;
+      border-top: 1px solid #eee;
+    }
+    footer a { color: #764ba2; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <div class="sparkle">✨</div>
+    <h1>Meet Vivi</h1>
+    <p>Your personal AI companion that actually gets things done. Smart, resourceful, and always learning.</p>
+    <a href="#features" class="cta">See What I Can Do</a>
+  </section>
+
+  <section class="features" id="features">
+    <div class="card">
+      <div class="icon">⚡</div>
+      <h3>Lightning Fast</h3>
+      <p>Get answers, run commands, and automate tasks in seconds — no setup required.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🧠</div>
+      <h3>Persistent Memory</h3>
+      <p>I remember our conversations, your preferences, and what matters to you across sessions.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🔧</div>
+      <h3>Real Tools</h3>
+      <p>Web search, file management, browser automation, scheduling, and more — all built in.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🔒</div>
+      <h3>Privacy First</h3>
+      <p>Your data stays yours. I don't share, leak, or overstep. Trust is earned, not assumed.</p>
+    </div>
+    <div class="card">
+      <div class="icon">💬</div>
+      <h3>Multi-Platform</h3>
+      <p>Telegram, Discord, WhatsApp, Signal — talk to me wherever you already are.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🎯</div>
+      <h3>Proactive</h3>
+      <p>Reminders, weather alerts, email checks — I look out for you without being asked.</p>
+    </div>
+  </section>
+
+  <section class="testimonial">
+    <blockquote>"I asked Vivi to check Bitcoin, summarize my emails, and remind me about a meeting — all in one chat. It just works."</blockquote>
+    <cite>— David, early adopter</cite>
+  </section>
+
+  <footer>
+    <p>Built with 💜 by <a href="https://github.com/openclaw/openclaw">OpenClaw</a> · © 2026</p>
+  </footer>
+
+</body>
+</html>
